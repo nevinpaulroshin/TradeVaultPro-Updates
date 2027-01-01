@@ -1,2 +1,2 @@
 # TradeVaultPro-Updates
-Official update distribution repository for TradeVault Pro
+Official update distribution repository for TradeVault
